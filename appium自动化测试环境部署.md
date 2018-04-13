@@ -10,6 +10,6 @@
 
 [appium新手入门（2）—— 安装 Android SDK](http://www.testclass.net/appium/appium-base-sdk/)
 
-[appium新手入门（1）—— appium介绍](appium新手入门http://www.testclass.net/appium/appium-base-summary/)
+[appium新手入门（1）—— appium介绍](http://www.testclass.net/appium/appium-base-summary/)
 
 [Appium移动自动化测试（一）--安装Appium](https://www.cnblogs.com/fnng/p/4540731.html)
